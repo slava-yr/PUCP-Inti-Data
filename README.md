@@ -21,3 +21,6 @@ This dataset provides outdoor measurements of photovoltaic (PV) modules represen
 - **Module Temperature Predictor.ipynb**: Notebook with an example application to estimate module temperature based on ambient variables. Comparision of different ML techniques and the NOCT baseline.
 - **Power Output Predictor.ipynb**:  Notebook with an example application to estimate module power output based on electrical and ambient variables. Comparision of different ML techniques and a formula baseline.
 
+## License
+The software code in this repository is licensed under the [MIT License](LICENSE).
+
